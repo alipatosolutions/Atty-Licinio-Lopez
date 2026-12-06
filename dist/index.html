@@ -28,4 +28,43 @@
     <details><summary>How should I share documents?</summary><p>Ask the office how it prefers to receive documents before sending copies. Keep case details and personal records out of public Facebook comments.</p></details>
   </div>
 </section>
-<section id="contact" class="contact"><div class="wrap"><div><p class="eyebrow">CONTACT</p><h2>Request a consultation</h2><p>Message the office on Facebook to ask about availability.</p></div><a class="gold" href="https://www.facebook.com/liciniolopezjd">Contact on Facebook</a></div></section><footer class="wrap">The Law Office of Atty. Licinio Angel Lopez Talip <span>Baybay</span></footer></body></html>
+<section id="contact" class="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-layout">
+    <div>
+      <p class="eyebrow">CONTACT &amp; APPOINTMENTS</p>
+      <h2 id="contact-title">Contact the office</h2>
+      <p>For an actual appointment, message the office directly through its Facebook page.</p>
+      <a class="outline" href="https://www.facebook.com/liciniolopezjd">Message the office on Facebook</a>
+      <section class="visit" aria-labelledby="visit-title">
+        <h3 id="visit-title">Plan your visit</h3>
+        <p class="sample-note">Sample office details for this demo</p>
+        <dl>
+          <dt>Office address</dt><dd>Suite 2, Example Building, Baybay City, Leyte</dd>
+          <dt>Telephone</dt><dd>+63 53 XXX XXXX</dd>
+          <dt>Email</dt><dd>office@lopezlaw.example</dd>
+          <dt>Office hours</dt><dd>Monday–Friday, 9 am–5 pm (Philippine time)</dd>
+        </dl>
+      </section>
+    </div>
+    <section class="enquiry" id="enquiry" aria-labelledby="enquiry-title">
+      <h3 id="enquiry-title">Make an enquiry</h3>
+      <p id="demo-note">Try the form with sample details. Submissions stay in this browser tab.</p>
+      <form id="enquiry-form" aria-describedby="demo-note">
+        <div class="form-pair">
+          <label>Full name<input id="visitor-name" type="text" required maxlength="100" placeholder="Alex Santos"></label>
+          <label>Email address<input type="email" required maxlength="254" placeholder="alex@example.com"></label>
+        </div>
+        <label>Enquiry topic<select required><option value="">Select a topic</option><option>General enquiry</option><option>Request a consultation</option><option>Civil law</option><option>Criminal law</option><option>Administrative law</option><option>Corporate law</option><option>Property law</option><option>Estate matters</option></select></label>
+        <label>Your message<textarea required rows="4" maxlength="2000" placeholder="What would you like to discuss?"></textarea></label>
+        <button type="submit" class="gold" id="submit-enquiry" disabled>Submit demo enquiry</button>
+        <noscript><p>Enable JavaScript to try the demo form.</p></noscript>
+      </form>
+      <div id="enquiry-result" hidden>
+        <p tabindex="-1" id="confirmation">Demo enquiry complete. Your sample message has been cleared. To reach the office, use its Facebook page.</p>
+        <button class="outline" type="button" id="another-enquiry">Try another enquiry</button>
+      </div>
+    </section>
+  </div>
+</section>
+<script src="enquiry.js" defer></script>
+<footer class="wrap">The Law Office of Atty. Licinio Angel Lopez Talip <span>Baybay</span></footer></body></html>

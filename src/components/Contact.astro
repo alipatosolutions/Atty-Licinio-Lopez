@@ -1,0 +1,33 @@
+<section id="contact" class="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-layout">
+    <div>
+      <p class="eyebrow">CONTACT &amp; APPOINTMENTS</p>
+      <h2 id="contact-title">Contact the office</h2>
+      <p>Call, email, or message the office to discuss availability. Confirm the meeting time and location before visiting.</p>
+      <a class="outline" href="https://www.facebook.com/liciniolopezjd">Message the office on Facebook</a>
+      <section class="visit" aria-labelledby="visit-title">
+        <h3 id="visit-title">Office contact details</h3>
+        <dl>
+          <dt>Phone</dt><dd><a href="tel:+639176257776">+63 917 625 7776</a></dd>
+          <dt>Email</dt><dd><a id="office-email" href="mailto:atty@liciniolopez.com">atty@liciniolopez.com</a></dd>
+          <dt>Notarization</dt><dd>Cebu City and Baybay City, Leyte</dd>
+        </dl>
+      </section>
+    </div>
+    <section class="enquiry" id="enquiry" aria-labelledby="enquiry-title">
+      <h3 id="enquiry-title">Make an enquiry</h3>
+      <p id="enquiry-note">Prepare a message for the office. Your email app opens so you can review and send it.</p>
+      <form id="enquiry-form" aria-describedby="enquiry-note">
+        <div class="form-pair">
+          <label>Full name<input id="visitor-name" type="text" required maxlength="100" name="visitor" autocomplete="name"></label>
+          <label>Email address<input type="email" required maxlength="254" name="reply" autocomplete="email"></label>
+        </div>
+        <label>Enquiry topic<select name="topic" required><option value="">Select a topic</option><option>General enquiry</option><option>Request a consultation</option><option>Civil law</option><option>Criminal law</option><option>Administrative law</option><option>Corporate law</option><option>Property law</option><option>Estate matters</option><option>Notarization</option></select></label>
+        <label>Your message<textarea name="message" required rows="4" maxlength="2000" placeholder="What would you like to discuss?"></textarea></label>
+        <button type="submit" class="gold" id="submit-enquiry" disabled>Open email draft</button>
+        <noscript><p>You can email atty@liciniolopez.com directly.</p></noscript>
+      </form>
+      <p id="enquiry-result" role="status" hidden>Finish sending your enquiry in your email app. If it didn’t open, email atty@liciniolopez.com directly or call the office.</p>
+    </section>
+  </div>
+</section>

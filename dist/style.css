@@ -39,3 +39,8 @@
 .enquiry :is(input,select,textarea,button):focus-visible {outline:2px solid var(--gold);outline-offset:2px}
 @media(max-width:800px){.contact .contact-layout{grid-template-columns:1fr;gap:32px;padding-block:48px}}
 @media(max-width:550px){.form-pair{grid-template-columns:1fr;gap:0}.visit dl{grid-template-columns:1fr;gap:0}.visit dd{margin:0 0 12px}}
+
+.practice-prep {margin:0 0 16px}
+.practice-prep summary {color:var(--gold);cursor:pointer;padding:4px 0}
+.practice-prep summary:focus-visible {outline:2px solid var(--gold);outline-offset:3px}
+.practice-prep p {margin:10px 0 0}
